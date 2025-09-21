@@ -1,0 +1,24 @@
+.bphoto1{
+	width:100%;
+}
+.bphoto2{
+	width:100%;
+}
+.background-photo{
+	background-image: url(../img/books7.jpg);
+	background-repeat: no repeat;
+	background-attachment: fixed;
+	background-size: 100% 100%;
+}
+
+
+
+h1{
+	text-align: center;
+	color: ghostwhite;
+	font-size: 30px;
+}
+
+ol{
+	font-size: 25px;
+}
